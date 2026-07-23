@@ -1,0 +1,43 @@
+/* ==========================================================================
+   DARK.CSS
+   Tema escuro — PREPARADO PARA O FUTURO, ainda não ativado na aplicação.
+
+   Como ativar quando for a hora:
+     1. Incluir este arquivo em index.html (após light.css).
+     2. Definir o atributo data-theme="dark" no elemento <html>
+        (manualmente, por preferência salva, ou via
+        `prefers-color-scheme: dark`).
+   Nenhum componente precisa ser alterado: todos consomem apenas as
+   variáveis semânticas definidas abaixo.
+   ========================================================================== */
+
+[data-theme='dark'] {
+  --color-bg:             var(--color-gray-900);
+  --color-surface:        var(--color-gray-800);
+  --color-surface-hover:  #2A303A;
+  --color-border:         #313944;
+  --color-border-strong:  #3D4655;
+
+  --color-text-primary:   var(--color-gray-50);
+  --color-text-secondary: var(--color-gray-400);
+  --color-text-muted:     #6B7280;
+  --color-text-on-primary:var(--color-white);
+
+  --color-accent:         var(--color-primary-500);
+  --color-accent-hover:   var(--color-primary-200);
+  --color-accent-soft:    rgba(59, 107, 224, 0.16);
+  --color-accent-soft-text: var(--color-primary-200);
+
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Ativação automática por preferência do sistema, opcional para o futuro:
+   basta remover o comentário abaixo quando o tema escuro for aprovado. */
+/*
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    ...mesmas variáveis do bloco acima...
+  }
+}
+*/

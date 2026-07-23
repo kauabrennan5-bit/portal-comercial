@@ -1,0 +1,137 @@
+{
+  "atualizadoEm": "2026-07-23",
+  "representantes": [
+    {
+      "id": "rep-001",
+      "nome": "Roseli",
+      "telefone": "(21) 99616-0415",
+      "empresas": ["FENIX", "COMETA", "DIVERPLAS", "BANG TOYS", "MARALEX", "STYLL BABY", "DCL LIVROS", "DB PLAY", "ZIP"]
+    },
+    {
+      "id": "rep-002",
+      "nome": "Maurício",
+      "telefone": "(21) 99225-9257",
+      "empresas": ["Divertoys", "Gelelé", "Doce Brinquedo", "Nig", "Semaan", "Sportbel (Bolas de time)", "Multikids", "Zippy"]
+    },
+    {
+      "id": "rep-003",
+      "nome": "José Geraldo",
+      "telefone": "(22) 99982-5189",
+      "empresas": ["Barão / Fun", "Copag", "Algazarra", "Jungee", "Pakitoys", "CAA Toys", "Cortex", "Mercotoys", "Dtoys", "Toia", "Roma", "Bandeirantes", "Bambê", "Bloxi"]
+    },
+    {
+      "id": "rep-004",
+      "nome": "Jamil",
+      "telefone": "(22) 99610-0490",
+      "empresas": ["BBR Toys", "Grow", "FutMagia", "Bambola", "Hasbro", "Toy Master / Importatudo", "Unitoys", "Tag Toys"]
+    },
+    {
+      "id": "rep-005",
+      "nome": "Maria",
+      "telefone": "(21) 99026-4334",
+      "empresas": ["Zein / Art Brink", "Lyke"]
+    },
+    {
+      "id": "rep-006",
+      "nome": "Farias",
+      "telefone": "(21) 99979-8705",
+      "empresas": ["Cotiplás", "Dm Toys"]
+    },
+    {
+      "id": "rep-007",
+      "nome": "Ronaldo",
+      "telefone": "(21) 97159-5606",
+      "empresas": ["Divplast", "Sidnyl", "Pica-pau", "Kaz / Fofy", "Hl Imports", "Lua de Cristal", "Brinquemix", "Mizpa (Guarda-chuva)", "Apolo Brinquedos", "Toyer", "Dutati", "P.A Brinquedos"]
+    },
+    {
+      "id": "rep-008",
+      "nome": "Alan",
+      "telefone": "(21) 99845-5557",
+      "empresas": ["Gato Amarelo"]
+    },
+    {
+      "id": "rep-009",
+      "nome": "Rodolfo",
+      "telefone": "(11) 97170-6077",
+      "empresas": ["Clio", "Skypaper"]
+    },
+    {
+      "id": "rep-010",
+      "nome": "Orlando",
+      "telefone": "(21) 96816-8940",
+      "empresas": ["Animativa"]
+    },
+    {
+      "id": "rep-011",
+      "nome": "Reginaldo",
+      "telefone": "(21) 96481-1574",
+      "empresas": ["GGB", "Samba Toys", "Anjo", "Nathor", "JxP Brink", "Usual Brinquedos", "Bee Toys", "BS Toys", "Milk", "Ark Toys"]
+    },
+    {
+      "id": "rep-012",
+      "nome": "José Temer",
+      "telefone": "(21) 98551-0707",
+      "empresas": ["Sunny"]
+    },
+    {
+      "id": "rep-013",
+      "nome": "Daniel",
+      "telefone": "(21) 98873-3774",
+      "empresas": ["Candide", "Toys Import (Carros Elétricos)"]
+    },
+    {
+      "id": "rep-014",
+      "nome": "Ciro",
+      "telefone": "(22) 99738-9798",
+      "empresas": ["Toyng", "DAC", "Silvania Families", "(Keplay) BRW Toys", "Yes Toys", "Babebi", "Cardoso", "Cometa", "Magic Toys", "Minix", "Gulliver", "Brink Model", "Grupo TN Papelaria"]
+    },
+    {
+      "id": "rep-015",
+      "nome": "Shelley",
+      "telefone": "(22) 98179-1778",
+      "empresas": ["Calesita Brinquedos", "Tateti Brinquedos", "Puff Toys", "MF Embalagens", "Smart Cadernos", "Off Paper", "Blocos Magnéticos"]
+    },
+    {
+      "id": "rep-016",
+      "nome": "Tiago Lego",
+      "telefone": "(21) 97227-4690",
+      "empresas": ["Lego / Lol / MCassab"]
+    },
+    {
+      "id": "rep-017",
+      "nome": "Bruno",
+      "telefone": "(21) 96537-1725",
+      "empresas": ["Goal Mochilas"]
+    },
+    {
+      "id": "rep-018",
+      "nome": "Luiz Gonçalves",
+      "telefone": "(21) 98168-0708",
+      "empresas": ["Pais e Filhos", "Gala"]
+    },
+    {
+      "id": "rep-019",
+      "nome": "Alexandre",
+      "telefone": "(21) 99984-3474",
+      "empresas": ["Elka Brinquedos"]
+    },
+    {
+      "id": "rep-020",
+      "nome": "Teixeira",
+      "telefone": null,
+      "empresas": ["Polibrinq", "Líder Brinquedos"]
+    },
+    {
+      "id": "rep-021",
+      "nome": "Montelibano",
+      "telefone": null,
+      "empresas": ["Nova Toys"]
+    },
+    {
+      "id": "rep-022",
+      "nome": "Fábio",
+      "telefone": "(21) 97004-5629",
+      "empresas": ["Cis / Sertic"]
+    }
+  ]
+}

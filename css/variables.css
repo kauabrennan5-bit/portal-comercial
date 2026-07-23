@@ -1,0 +1,105 @@
+/* ==========================================================================
+   VARIABLES.CSS
+   Tokens de design do sistema. Toda cor, espaçamento e tipografia usada
+   na aplicação deriva daqui — isso é o que permite trocar o tema
+   (ex.: modo escuro futuro) sem tocar nos componentes.
+   ========================================================================== */
+
+:root {
+  /* ---- Cor primária (azul corporativo) e variações ----------------------
+     Usada APENAS em elementos de destaque: botões, links, cabeçalhos,
+     estados ativos e detalhes pontuais. Nunca como cor de fundo geral. */
+  --color-primary-50:  #EFF4FF;
+  --color-primary-100: #DBE7FE;
+  --color-primary-200: #BFD4FE;
+  --color-primary-500: #3B6BE0;
+  --color-primary-600: #1D4ED8; /* cor primária oficial */
+  --color-primary-700: #1E40AF;
+  --color-primary-800: #1E3A8A;
+
+  /* ---- Neutros (base da identidade: branco, cinza-claro, cinza-escuro) -- */
+  --color-white:      #FFFFFF;
+  --color-gray-50:    #F7F8FA;
+  --color-gray-100:   #F1F2F5;
+  --color-gray-200:   #E5E8EC;
+  --color-gray-300:   #D6DAE1;
+  --color-gray-400:   #9AA3AF;
+  --color-gray-500:   #717A88;
+  --color-gray-600:   #545C6A;
+  --color-gray-700:   #3A414C;
+  --color-gray-800:   #232830;
+  --color-gray-900:   #14171C;
+
+  /* ---- Semânticas (mapeadas para os neutros/primária; ativado por tema) - */
+  --color-bg:              var(--color-gray-50);
+  --color-surface:         var(--color-white);
+  --color-surface-hover:   var(--color-gray-50);
+  --color-border:          var(--color-gray-200);
+  --color-border-strong:   var(--color-gray-300);
+
+  --color-text-primary:    var(--color-gray-900);
+  --color-text-secondary:  var(--color-gray-500);
+  --color-text-muted:      var(--color-gray-400);
+  --color-text-on-primary: var(--color-white);
+
+  --color-accent:          var(--color-primary-600);
+  --color-accent-hover:    var(--color-primary-700);
+  --color-accent-soft:     var(--color-primary-50);
+  --color-accent-soft-text:var(--color-primary-700);
+
+  --color-focus-ring:      var(--color-primary-500);
+
+  /* ---- Tipografia --------------------------------------------------------
+     Pilha de fontes 100% de sistema — sem requisição de rede (CDN de
+     fontes), o que evita falhas de carregamento em redes corporativas
+     com proxy/firewall restrito e mantém o carregamento instantâneo.
+     -apple-system/Segoe UI/Roboto cobrem macOS, Windows e Linux/Android
+     com faces de alta qualidade nativas de cada plataforma. */
+  --font-display: -apple-system, 'Segoe UI', 'Roboto', system-ui, sans-serif;
+  --font-body:    -apple-system, 'Segoe UI', 'Roboto', system-ui, sans-serif;
+
+  --fs-xs:   0.75rem;   /* 12px — legendas, metadados */
+  --fs-sm:   0.8125rem; /* 13px — texto secundário */
+  --fs-base: 0.9375rem; /* 15px — corpo padrão */
+  --fs-md:   1.0625rem; /* 17px — nome do representante no card */
+  --fs-lg:   1.375rem;  /* 22px — títulos de seção */
+  --fs-xl:   1.75rem;   /* 28px — título principal do header */
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  /* ---- Espaçamento (escala base 4px) ------------------------------------ */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* ---- Raio e sombra ------------------------------------------------------
+     Raios discretos e sombras muito suaves: linguagem de software
+     corporativo, não de app de consumo. */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(20, 23, 28, 0.04);
+  --shadow-sm: 0 1px 3px rgba(20, 23, 28, 0.06), 0 1px 2px rgba(20, 23, 28, 0.04);
+  --shadow-md: 0 8px 24px rgba(20, 23, 28, 0.08);
+  --shadow-lg: 0 16px 40px rgba(20, 23, 28, 0.14);
+
+  /* ---- Transições ---------------------------------------------------------- */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+
+  /* ---- Layout -------------------------------------------------------------- */
+  --header-height: 64px;
+  --container-max: 1280px;
+}

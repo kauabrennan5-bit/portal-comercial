@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Comercial | Bazar Opção – Brinquedos</title>
+  <meta name="description" content="Portal Comercial Bazar Opção — cadastro e consulta de representantes comerciais." />
+
+  <!-- Folhas de estilo, carregadas em ordem de especificidade crescente -->
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/themes/light.css" />
+  <link rel="stylesheet" href="./css/themes/dark.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components/search-bar.css" />
+  <link rel="stylesheet" href="./css/components/badge.css" />
+  <link rel="stylesheet" href="./css/components/card.css" />
+  <link rel="stylesheet" href="./css/components/modal.css" />
+  <link rel="stylesheet" href="./css/components/empty-state.css" />
+</head>
+<body>
+
+  <!-- ==================== CABEÇALHO ==================== -->
+  <header class="app-header">
+    <div class="container app-header__top">
+      <div class="app-header__brand">
+        <div class="app-header__mark" aria-hidden="true">BO</div>
+        <div class="app-header__titles">
+          <h1 class="app-header__title">
+            Portal Comercial <span class="app-header__title-accent">– Bazar Opção</span>
+          </h1>
+          <p class="app-header__subtitle">Cadastro de Representantes Comerciais</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container app-toolbar">
+      <div id="search-bar-root"></div>
+    </div>
+  </header>
+
+  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
+  <main class="app-main container">
+
+    <div class="results-summary">
+      <p class="results-summary__count" id="results-count" aria-live="polite"></p>
+    </div>
+
+    <!-- Estado de carregamento inicial -->
+    <div id="loading-state" class="empty-state" hidden>
+      <p class="empty-state__title">Carregando representantes...</p>
+    </div>
+
+    <!-- Estado de erro no carregamento dos dados -->
+    <div id="error-state" class="empty-state" hidden>
+      <p class="empty-state__title">Não foi possível carregar os dados</p>
+      <p class="empty-state__description" data-error-message></p>
+    </div>
+
+    <!-- Estado vazio (busca sem resultados), populado via JS -->
+    <div id="empty-state-container"></div>
+
+    <!-- Grade de cards -->
+    <section class="card-grid" id="card-grid" aria-label="Lista de representantes"></section>
+
+    <!-- Sentinela usada pelo IntersectionObserver para renderização em lotes -->
+    <div id="grid-sentinel" aria-hidden="true"></div>
+  </main>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="app-footer">
+    <p>Portal Comercial · Bazar Opção – Brinquedos</p>
+  </footer>
+
+  <!-- ==================== MODAL DE DETALHES ==================== -->
+  <div id="modal-root"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* ==========================================================================
+   CARD.CSS
+   Card de representante. É a unidade repetida centenas de vezes na grade —
+   por isso o cuidado extra em manter o markup e o custo de estilo mínimos.
+   ========================================================================== */
+
+.rep-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  transition: border-color var(--duration-base) var(--ease-standard),
+              box-shadow var(--duration-base) var(--ease-standard),
+              transform var(--duration-base) var(--ease-standard);
+}
+
+.rep-card:hover,
+.rep-card:focus-visible {
+  border-color: var(--color-primary-200);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.rep-card:active {
+  transform: translateY(0);
+}
+
+.rep-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Avatar de iniciais: cor derivada deterministicamente do nome (ver
+   utils/avatarColor.js), sempre dentro da paleta azul/neutra da marca —
+   dá identidade visual a cada card sem introduzir cores fora do sistema. */
+.rep-card__avatar {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-base);
+}
+
+.rep-card__heading {
+  min-width: 0;
+}
+
+.rep-card__name {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-primary);
+  font-family: var(--font-display);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rep-card__phone {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.rep-card__phone--empty {
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.rep-card__phone svg {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+}
+
+.rep-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--color-border);
+}
+
+.rep-card__hint {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  margin-top: var(--space-1);
+}
+
+/* Realce do termo pesquisado dentro do texto do card */
+mark {
+  background-color: var(--color-primary-100);
+  color: var(--color-primary-800);
+  border-radius: 3px;
+  padding: 0 1px;
+}
